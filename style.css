@@ -344,6 +344,18 @@ body {
     }
 }
 
+#bg-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('bg.jpg') center center / cover no-repeat fixed;
+    z-index: -1;
+    /* 移动设备显示，PC隐藏 */
+    display: block;
+}
+
 #bg-video {
     position: fixed;
     top: 0;
@@ -352,26 +364,17 @@ body {
     height: 100%;
     object-fit: cover;
     z-index: -1;
-}
-
-#bg-image {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: -1;
+    /* PC显示，移动设备隐藏 */
     display: none;
 }
 
-/* 手机版：显示背景图片，隐藏视频 */
-@media (max-width: 768px) {
-    #bg-video {
+/* PC设备：隐藏图片，显示视频 */
+@media (min-width: 1024px) {
+    #bg-image {
         display: none;
     }
     
-    #bg-image {
+    #bg-video {
         display: block;
     }
 }
