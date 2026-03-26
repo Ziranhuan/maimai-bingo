@@ -1,0 +1,152 @@
+[
+  {
+    "id": 0,
+    "level": "S",
+    "content": "1pc内完成红绿蓝白四种颜色主题曲绘各一首歌曲",
+    "description": "完成率≥100.0000。仅取歌曲等级13+以上为有效成绩（歌曲等级13取100.5000为有效成绩）"
+  },
+  {
+    "id": 1,
+    "level": "S",
+    "content": "1pc内完成从13至14+各一首jack为谱师的歌曲",
+    "description": "要求平均完成率≥100.0000。99.5000记0.5,100.0000记1,100.5000记1.5，100.7500记2，pc结束后平均数≥1即为完成"
+  },
+  {
+    "id": 2,
+    "level": "S",
+    "content": "1pc内clear regulus，图灵之迹，temptation的master难度",
+    "description": "要求regulus与图灵之迹的平均分不得低于temptation成绩的1%。守护最好的百合咲——IP：天界"
+  },
+  {
+    "id": 3,
+    "level": "S",
+    "content": "1pc内不限次数，满速touch游玩出生紫谱",
+    "description": "完成率100%以上。其实不吓人，出生的touch只有几个固定地方"
+  },
+  {
+    "id": 4,
+    "level": "S",
+    "content": "1pc以内，将星星调整至-1.0，游玩直入光、our wrenally、DX圣诞三首的master",
+    "description": "完成率平均必须到达SS。我觉得这有助于提升星星记忆力.jpg"
+  },
+  {
+    "id": 5,
+    "level": "A",
+    "content": "挑战A1 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 6,
+    "level": "A",
+    "content": "挑战A2 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 7,
+    "level": "A",
+    "content": "挑战A3 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 8,
+    "level": "A",
+    "content": "挑战A4 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 9,
+    "level": "A",
+    "content": "挑战A5 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 10,
+    "level": "A",
+    "content": "挑战A6 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 11,
+    "level": "A",
+    "content": "挑战A7 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 12,
+    "level": "A",
+    "content": "挑战A8 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 13,
+    "level": "A",
+    "content": "挑战A9 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 14,
+    "level": "A",
+    "content": "挑战A10 - 中级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 15,
+    "level": "B",
+    "content": "挑战B1 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 16,
+    "level": "B",
+    "content": "挑战B2 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 17,
+    "level": "B",
+    "content": "挑战B3 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 18,
+    "level": "B",
+    "content": "挑战B4 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 19,
+    "level": "B",
+    "content": "挑战B5 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 20,
+    "level": "B",
+    "content": "挑战B6 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 21,
+    "level": "B",
+    "content": "挑战B7 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 22,
+    "level": "B",
+    "content": "挑战B8 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 23,
+    "level": "B",
+    "content": "挑战B9 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  },
+  {
+    "id": 24,
+    "level": "B",
+    "content": "挑战B10 - 初级难度挑战",
+    "description": "这是一个示例占位符，请替换为实际内容"
+  }
+]

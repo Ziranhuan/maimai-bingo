@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maimai BINGO 挑战赛</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>🎵 Maimai BINGO 挑战赛</h1>
+        <div class="header-buttons">
+            <button id="initBtn" class="init-btn">🎲 生成新游戏</button>
+            <button id="resetBtn" class="reset-btn">🔄 重置</button>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-item">
+            <span>A队完成进度</span>
+            <span id="teamAStats">0/25</span>
+        </div>
+        <div class="stat-item">
+            <span>B队完成进度</span>
+            <span id="teamBStats">0/25</span>
+        </div>
+        <div class="stat-item">
+            <span>A队连线</span>
+            <span id="teamALines">0/9</span>
+        </div>
+        <div class="stat-item">
+            <span>B队连线</span>
+            <span id="teamBLines">0/9</span>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <!-- A队 BINGO 地图 -->
+        <div class="team-section">
+            <h2>A队</h2>
+            <div class="grid-wrapper">
+                <div id="gridTeamA" class="grid-container"></div>
+                <svg id="linesTeamA" class="lines-overlay"></svg>
+            </div>
+        </div>
+
+        <!-- B队 BINGO 地图 -->
+        <div class="team-section">
+            <h2>B队</h2>
+            <div class="grid-wrapper">
+                <div id="gridTeamB" class="grid-container"></div>
+                <svg id="linesTeamB" class="lines-overlay"></svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- 内容提示气泡 -->
+    <div id="tooltip" class="tooltip hidden">
+        <div class="tooltip-content">
+            <div class="tooltip-title" id="tooltipTitle"></div>
+            <div class="tooltip-desc" id="tooltipDesc"></div>
+        </div>
+    </div>
+
+    <video autoplay muted loop id="bg-video">
+        <source src="bg.mp4" type="video/mp4">
+        您的浏览器不支持 HTML5 视频。
+    </video>
+
+    <!-- 配置菜单弹窗 -->
+    <div id="configModalOverlay" class="modal-overlay hidden"></div>
+    <div id="configModal" class="config-modal hidden">
+        <div class="modal-header">
+            <h2>🎮 配置游戏</h2>
+            <button id="configModalClose" class="modal-close">&times;</button>
+        </div>
+        
+        <!-- 页签切换 -->
+        <div class="modal-tabs">
+            <button class="tab-btn active" data-tab="simple">📊 简易模式</button>
+            <button class="tab-btn" data-tab="fixed">📍 固定模式</button>
+        </div>
+
+        <!-- 简易模式 -->
+        <div id="simpleMode" class="tab-content active">
+            <div class="config-form">
+                <div class="form-group">
+                    <label for="countS">S难度数量：</label>
+                    <input type="number" id="countS" min="0" max="25" value="5">
+                </div>
+                <div class="form-group">
+                    <label for="countA">A难度数量：</label>
+                    <input type="number" id="countA" min="0" max="25" value="10">
+                </div>
+                <div class="form-group">
+                    <label for="countB">B难度数量：</label>
+                    <input type="number" id="countB" min="0" max="25" value="10">
+                </div>
+                <div id="simpleModeStatus" class="status-info"></div>
+            </div>
+        </div>
+
+        <!-- 固定模式 -->
+        <div id="fixedMode" class="tab-content">
+            <div class="fixed-config">
+                <p class="fixed-tip">🖱️ 点击下方网格设置每个位置的难度</p>
+                <div id="fixedGrid" class="fixed-grid"></div>
+                <div id="fixedModeStatus" class="status-info"></div>
+            </div>
+        </div>
+
+        <!-- 模态框按钮 -->
+        <div class="modal-footer">
+            <button id="configResetBtn" class="btn-secondary">🔄 重置</button>
+            <button id="configGenerateBtn" class="btn-primary" disabled>✓ 生成游戏</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

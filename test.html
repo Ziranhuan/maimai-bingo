@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maimai BINGO 测试</title>
+</head>
+<body>
+    <h1>检查浏览器控制台 (按 F12)</h1>
+    <p>打开开发者工具，查看 Console 标签页中的日志信息</p>
+    <script>
+        console.log('=== 测试开始 ===');
+        
+        // 测试 fetch 是否能加载 data.json
+        fetch('data.json')
+            .then(response => {
+                console.log('✓ data.json 已找到');
+                return response.json();
+            })
+            .then(data => {
+                console.log('✓ 成功解析 JSON');
+                console.log('题目总数:', data.length);
+                console.log('前 3 个题目:', data.slice(0, 3));
+            })
+            .catch(error => {
+                console.error('✗ 加载失败:', error);
+            });
+    </script>
+</body>
+</html>
