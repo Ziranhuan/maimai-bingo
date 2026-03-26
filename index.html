@@ -62,10 +62,14 @@
         </div>
     </div>
 
-    <video autoplay muted loop id="bg-video">
+    <!-- 桌面版背景：视频 -->
+    <video autoplay muted loop id="bg-video" class="desktop-bg">
         <source src="bg.mp4" type="video/mp4">
         您的浏览器不支持 HTML5 视频。
     </video>
+
+    <!-- 手机版背景：图片 -->
+    <img src="phonebg.jpg" alt="背景" id="bg-image" class="mobile-bg">
 
     <!-- 配置菜单弹窗 -->
     <div id="configModalOverlay" class="modal-overlay hidden"></div>

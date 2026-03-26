@@ -354,6 +354,28 @@ body {
     z-index: -1;
 }
 
+#bg-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    display: none;
+}
+
+/* 手机版：显示背景图片，隐藏视频 */
+@media (max-width: 768px) {
+    #bg-video {
+        display: none;
+    }
+    
+    #bg-image {
+        display: block;
+    }
+}
+
 /* ========== 配置弹窗样式 ========== */
 .modal-overlay {
     position: fixed;
